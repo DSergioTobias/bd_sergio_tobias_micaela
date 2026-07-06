@@ -1,0 +1,6 @@
+supplier_id	supplier_name	city_id
+4	Ferreteria del Caribe S.A.S	3
+product_id	product_name	category_id
+5	Careta de Soldar	2
+supplier_id	supplier_name	city_name
+3	Suministros Global S.A.S	Barranquilla

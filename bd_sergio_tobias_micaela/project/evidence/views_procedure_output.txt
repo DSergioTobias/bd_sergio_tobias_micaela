@@ -1,0 +1,29 @@
++------------+--------------------+----------------------------------------+-----------------+
+| product_id | product_name       | category_name                          | available_stock |
++------------+--------------------+----------------------------------------+-----------------+
+|          3 | Guantes de Nitrilo | Elementos de Proteccion Personal (EPP) |             340 |
+|          4 | Casco Industrial   | Elementos de Proteccion Personal (EPP) |            -192 |
+|          2 | Electrodo E6013    | Consumibles                            |            -211 |
+|          1 | Disco de Corte 4.5 | Herramientas                           |            -595 |
++------------+--------------------+----------------------------------------+-----------------+
++-------------+-----------------------------+---------------+-----------------------+-----------------------+-----------------------+
+| supplier_id | supplier_name               | supplier_city | total_purchase_orders | total_units_purchased | total_purchased_value |
++-------------+-----------------------------+---------------+-----------------------+-----------------------+-----------------------+
+|           1 | Aceros del Norte S.A.S      | Cartagena     |                     3 |                   362 |           26752702.00 |
+|           3 | Suministros Global S.A.S    | Barranquilla  |                     1 |                   185 |           22875805.00 |
+|           2 | Industriales S.A.S          | Barranquilla  |                     3 |                   255 |           15902036.00 |
+|           4 | Ferreteria del Caribe S.A.S | Santa Marta   |                     0 |                  NULL |                  NULL |
++-------------+-----------------------------+---------------+-----------------------+-----------------------+-----------------------+
++-------------+------------------------+---------------+
+| supplier_id | supplier_name          | supplier_city |
++-------------+------------------------+---------------+
+|           1 | Aceros del Norte S.A.S | Cartagena     |
++-------------+------------------------+---------------+
++-------------+-----------------------------+---------------+
+| supplier_id | supplier_name               | supplier_city |
++-------------+-----------------------------+---------------+
+|           1 | Aceros del Norte S.A.S      | Cartagena     |
+|           2 | Industriales S.A.S          | Barranquilla  |
+|           3 | Suministros Global S.A.S    | Barranquilla  |
+|           4 | Ferreteria del Caribe S.A.S | Santa Marta   |
++-------------+-----------------------------+---------------+
